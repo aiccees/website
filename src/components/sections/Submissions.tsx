@@ -11,7 +11,7 @@ const info = [
   {
     id: 1,
     status: "red",
-    text: "Research Paper Submission",
+    text: "Abstract / Full Research Paper Submission",
     date: paperSubmissionOpenLabel ?? TO_BE_ANNOUNCED,
     description: "Submission portal opens for all participants",
     icon: Calendar,
@@ -19,9 +19,9 @@ const info = [
   {
     id: 2,
     status: "amber",
-    text: "Research Paper Submission Deadline",
+    text: "Abstract / Full Research Paper Submission Deadline",
     date: paperSubmissionDeadlineLabel ?? TO_BE_ANNOUNCED,
-    description: "Final deadline for all research paper submissions",
+    description: "Final deadline for all abstract and full research paper submissions",
     icon: Calendar,
   },
   {
