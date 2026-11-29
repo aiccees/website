@@ -6,6 +6,7 @@ import vero from "@/public/images/conference-chairs/verro.jpg"
 import mbohwa from "@/public/images/conference-chairs/charles-mbohwa.jpg"
 import ogueke from "@/public/images/conference-chairs/ogueke.jpg"
 import asare from "@/public/images/conference-chairs/asare.jpg"
+import misbahu from "@/public/images/conference-chairs/misbahu.jpg"
 // Photo used exactly as supplied (not enhanced), at her request
 import jiska from "@/public/images/conference-chairs/jiska-de-groot.jpg"
 
@@ -64,6 +65,15 @@ export const conferenceChairInfo = [
         role: "Conference Co-Chair",
         school: "CEO Tovero Energy Ltd.",
         image: vero
+    },
+    {
+        id: 8,
+        name: "Professor Misbahu Ladan Mohammed",
+        role: "Conference Co-Chair",
+        school: "Usmanu Danfodiyo University, Sokoto",
+        portfolio: "Director, Centre for Advanced Science Research and Analytical Services (CASRAS), Usmanu Danfodiyo University, Sokoto. \nFellow, Solar Energy Society of Nigeria (FSESN).",
+        bio: "Professor Misbahu Ladan Mohammed currently serves as the Director of the Centre for Advanced Science Research and Analytical Services (CASRAS), Usmanu Danfodiyo University, Sokoto. He holds a Ph.D in Chemical Engineering from London South Bank University, UK, an M.Sc with Distinction in Advanced Process Engineering from Loughborough University, UK, and a B.Sc in Applied Chemistry from UDUS.\n\nA renowned researcher in renewable energy, he has successfully supervised several M.Sc and Ph.D research projects in the areas of biofuels, solar thermal systems, and hybrid solar PV-diesel systems.\n\nProfessor Mohammed has secured several prestigious grants for clean energy access from international organizations, including:\n1. Transforming Energy Access-Learning Partnership (TEA-LP), University of Cape Town, South Africa.\n2. The Energy Saving Trust, UK.\n3. CLASP (the Collaborative Labeling and Appliance Standards Program), USA\n\nHe is a Fellow of the Solar Energy Society of Nigeria (FSESN) as well as an active member of several professional bodies, including the Institute of Chartered Chemists of Nigeria (ICCON), the Chemical Society of Nigeria (CSN), the Polymer Institute of Nigeria (PIN), and the Society for Chemical Industry (SCI), United Kingdom.",
+        image: misbahu
     },
 ]
 

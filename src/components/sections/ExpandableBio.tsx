@@ -9,7 +9,7 @@ export function ExpandableBio({ summary, bio }: { summary?: string; bio?: string
     const showFull = open && !!bio
     return (
         <div className="mb-4 text-sm">
-            <p className={showFull ? "text-left leading-relaxed" : "text-center"}>
+            <p className={showFull ? "text-left leading-relaxed whitespace-pre-line" : "text-center"}>
                 {showFull ? bio : summary}
             </p>
             {bio && (
