@@ -5,6 +5,7 @@ import logo4 from "@/public/images/aicess/logo4.png";
 import logo5 from "@/public/images/aicess/logo5.png";
 import logo6 from "@/public/images/aicess/logo6.png"
 import logo7 from "@/public/images/aicess/logo7.png";
+import logo8 from "@/public/images/aicess/logo8.png";
 import svg1 from "@/public/images/aicess/svg1.png";
 import svg2 from "@/public/images/aicess/svg2.png";
 import svg3 from "@/public/images/aicess/svg3.png";
@@ -86,6 +87,12 @@ export const aicess = {
         logo: logo7,
         number: "15",
         description: "Clean Energy Innovation Challenge Finalists",
+      },
+      {
+        id: 8,
+        logo: logo8,
+        number: "3",
+        description: "Exhibitions",
       },
   ]
 };

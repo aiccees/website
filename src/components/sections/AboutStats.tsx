@@ -52,7 +52,7 @@ function StatsCard({
 // (src/components/data_models/conferences.ts), so both always match.
 export default function AboutStats() {
   return (
-    <div className="container mx-auto grid grid-cols-2 px-6 md:grid-cols-3 place-items-center gap-6 mb-14 mt-10 relative z-10">
+    <div className="container mx-auto grid grid-cols-2 px-6 md:grid-cols-4 place-items-center gap-6 mb-14 mt-10 relative z-10">
       {aicess.aicessStats.map((item, index, list) => (
         <StatsCard
           key={item.id}
@@ -62,7 +62,7 @@ export default function AboutStats() {
           // a last number left alone on its row is centred across the row
           className={
             index === list.length - 1
-              ? `${list.length % 2 === 1 ? "col-span-2" : ""} ${list.length % 3 === 1 ? "md:col-span-3" : "md:col-span-1"}`
+              ? `${list.length % 2 === 1 ? "col-span-2" : ""} ${list.length % 4 === 1 ? "md:col-span-4" : "md:col-span-1"}`
               : ""
           }
         />
