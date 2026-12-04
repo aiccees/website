@@ -11,7 +11,7 @@ const info = [
   {
     id: 1,
     status: "red",
-    text: "Research Paper Submission",
+    text: "Abstract / Full Research Paper Submission",
     date: paperSubmissionOpenLabel ?? TO_BE_ANNOUNCED,
     description: "Submission portal opens for all participants",
     icon: Calendar,
@@ -19,9 +19,9 @@ const info = [
   {
     id: 2,
     status: "amber",
-    text: "Research Paper Submission Deadline",
+    text: "Abstract / Full Research Paper Submission Deadline",
     date: paperSubmissionDeadlineLabel ?? TO_BE_ANNOUNCED,
-    description: "Final deadline for all research paper submissions",
+    description: "Final deadline for all abstract and full research paper submissions",
     icon: Calendar,
   },
   {
@@ -187,6 +187,34 @@ function Submissions() {
                   </div>
                 </motion.div>
               ))}
+            </motion.div>
+
+            {/* AICCEES 2027 Call for Abstract / Paper Submission flyer */}
+            <motion.div
+              variants={itemVariants}
+              className="flex flex-col items-center gap-4 mt-10"
+            >
+              <a
+                href="/images/flyers/aiccees-2027-call-for-abstract-paper.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full max-w-md rounded-xl overflow-hidden shadow-2xl ring-1 ring-white/20 hover:ring-white/50 transition"
+              >
+                <img
+                  src="/images/flyers/aiccees-2027-call-for-abstract-paper.jpg"
+                  alt="AICCEES 2027 Call for Abstract / Paper Submission: thematic areas, submission dates and email"
+                  className="w-full h-auto"
+                  loading="lazy"
+                />
+              </a>
+              <a
+                href="/images/flyers/aiccees-2027-call-for-abstract-paper.jpg"
+                download="AICCEES-2027-Call-for-Abstract-Paper.jpg"
+                className="inline-flex items-center gap-2 rounded-md bg-white text-green-900 font-medium px-4 h-10 hover:bg-green-50 transition-colors"
+              >
+                <Download className="w-4 h-4" />
+                Download the Call for Abstract / Paper flyer
+              </a>
             </motion.div>
 
             <motion.div

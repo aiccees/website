@@ -6,8 +6,11 @@ import vero from "@/public/images/conference-chairs/verro.jpg"
 import mbohwa from "@/public/images/conference-chairs/charles-mbohwa.jpg"
 import ogueke from "@/public/images/conference-chairs/ogueke.jpg"
 import asare from "@/public/images/conference-chairs/asare.jpg"
+import misbahu from "@/public/images/conference-chairs/misbahu.jpg"
 // Photo used exactly as supplied (not enhanced), at her request
 import jiska from "@/public/images/conference-chairs/jiska-de-groot.jpg"
+// Same photo as on the Keynote Speakers page (AICCEES 2024)
+import sokona from "@/public/images/keynote_speakers/sokono.jpg"
 
 export const conferenceChairInfo = [
     {
@@ -65,6 +68,15 @@ export const conferenceChairInfo = [
         school: "CEO Tovero Energy Ltd.",
         image: vero
     },
+    {
+        id: 8,
+        name: "Professor Misbahu Ladan Mohammed",
+        role: "Conference Co-Chair",
+        school: "Usmanu Danfodiyo University, Sokoto",
+        portfolio: "Director, Centre for Advanced Science Research and Analytical Services (CASRAS), Usmanu Danfodiyo University, Sokoto. \nFellow, Solar Energy Society of Nigeria (FSESN).",
+        bio: "Professor Misbahu Ladan Mohammed currently serves as the Director of the Centre for Advanced Science Research and Analytical Services (CASRAS), Usmanu Danfodiyo University, Sokoto. He holds a Ph.D in Chemical Engineering from London South Bank University, UK, an M.Sc with Distinction in Advanced Process Engineering from Loughborough University, UK, and a B.Sc in Applied Chemistry from UDUS.\n\nA renowned researcher in renewable energy, he has successfully supervised several M.Sc and Ph.D research projects in the areas of biofuels, solar thermal systems, and hybrid solar PV-diesel systems.\n\nProfessor Mohammed has secured several prestigious grants for clean energy access from international organizations, including:\n1. Transforming Energy Access-Learning Partnership (TEA-LP), University of Cape Town, South Africa.\n2. The Energy Saving Trust, UK.\n3. CLASP (the Collaborative Labeling and Appliance Standards Program), USA\n\nHe is a Fellow of the Solar Energy Society of Nigeria (FSESN) as well as an active member of several professional bodies, including the Institute of Chartered Chemists of Nigeria (ICCON), the Chemical Society of Nigeria (CSN), the Polymer Institute of Nigeria (PIN), and the Society for Chemical Industry (SCI), United Kingdom.",
+        image: misbahu
+    },
 ]
 
 // AICCEES Advisory Council (more members to be added)
@@ -85,5 +97,14 @@ export const advisoryCouncilInfo = [
         portfolio: "Senior Researcher, Energy, Climate and Development programme, African Climate and Development Initiative (ACDI), University of Cape Town. \nPrincipal Investigator, Transforming Energy Access Learning Partnership.",
         bio: "Jiska de Groot is a Senior Researcher in the Energy, Climate and Development programme at the University of Cape Town's African Climate and Development Initiative (ACDI). Her work focuses on energy access and the localisation of energy innovation in African contexts, with a particular interest in how new technologies and solutions can be adapted to serve communities across the continent. She is the Principal Investigator of the Transforming Energy Access Learning Partnership. Jiska brings a systems-oriented perspective to the complex social, economic, and policy dimensions of the energy transition in Africa.",
         image: jiska
+    },
+    {
+        id: 3,
+        name: "Professor Youba Sokona",
+        role: "Advisory Council Member",
+        school: "University College London (Honorary Professor)",
+        portfolio: "Former Vice-Chair, Intergovernmental Panel on Climate Change (IPCC). \nInaugural Coordinator, African Climate Policy Centre.",
+        bio: "Prof. Sokona, with over 40 years of experience addressing energy, environment, and sustainable development in Africa, has been at the heart of numerous national and continental initiatives. He was a Vice-Chair of the Intergovernmental Panel on Climate Change (IPCC) Sixth Assessment Report, after serving as Co-Chair of IPCC Working Group III for the Fifth Assessment Report, and has been a Lead Author since 1990. He has a proven track record of organizational leadership and management, including as the Inaugural Coordinator of the African Climate Policy Centre and as Executive Secretary of the Sahara and the Sahel Observatory.\n\nProf. Sokona is affiliated with numerous boards and organizations. He is, among others, an Honorary Professor at University College London, a member of The World Academy of Sciences, the African Academy of Sciences, the International Council of Science, an Associate Member of the National Academy of Sciences and Technology of Senegal, and an Honorary Member of the Academy of Sciences of Mali. In short, Prof. Sokona is a global figure with deep technical knowledge, extensive policy experience, and an unwavering personal commitment to African-led development.",
+        image: sokona
     },
 ]
