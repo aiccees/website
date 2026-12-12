@@ -7,6 +7,7 @@ import mbohwa from "@/public/images/conference-chairs/charles-mbohwa.jpg"
 import ogueke from "@/public/images/conference-chairs/ogueke.jpg"
 import asare from "@/public/images/conference-chairs/asare.jpg"
 import misbahu from "@/public/images/conference-chairs/misbahu.jpg"
+import oduoza from "@/public/images/conference-chairs/oduoza.jpg"
 // Photo used exactly as supplied (not enhanced), at her request
 import jiska from "@/public/images/conference-chairs/jiska-de-groot.jpg"
 // Same photo as on the Keynote Speakers page (AICCEES 2024)
@@ -76,6 +77,15 @@ export const conferenceChairInfo = [
         portfolio: "Director, Centre for Advanced Science Research and Analytical Services (CASRAS), Usmanu Danfodiyo University, Sokoto. \nFellow, Solar Energy Society of Nigeria (FSESN).",
         bio: "Professor Misbahu Ladan Mohammed currently serves as the Director of the Centre for Advanced Science Research and Analytical Services (CASRAS), Usmanu Danfodiyo University, Sokoto. He holds a Ph.D in Chemical Engineering from London South Bank University, UK, an M.Sc with Distinction in Advanced Process Engineering from Loughborough University, UK, and a B.Sc in Applied Chemistry from UDUS.\n\nA renowned researcher in renewable energy, he has successfully supervised several M.Sc and Ph.D research projects in the areas of biofuels, solar thermal systems, and hybrid solar PV-diesel systems.\n\nProfessor Mohammed has secured several prestigious grants for clean energy access from international organizations, including:\n1. Transforming Energy Access-Learning Partnership (TEA-LP), University of Cape Town, South Africa.\n2. The Energy Saving Trust, UK.\n3. CLASP (the Collaborative Labeling and Appliance Standards Program), USA\n\nHe is a Fellow of the Solar Energy Society of Nigeria (FSESN) as well as an active member of several professional bodies, including the Institute of Chartered Chemists of Nigeria (ICCON), the Chemical Society of Nigeria (CSN), the Polymer Institute of Nigeria (PIN), and the Society for Chemical Industry (SCI), United Kingdom.",
         image: misbahu
+    },
+    {
+        id: 9,
+        name: "Professor Chike F. Oduoza",
+        role: "Conference Co-Chair",
+        school: "University of Wolverhampton, UK",
+        portfolio: "Professor in Process and Manufacturing Engineering and Head of Chemical Engineering, University of Wolverhampton, UK. \nChartered Engineer; Fellow, Institution of Chemical Engineers.",
+        bio: "Prof. Chike F. Oduoza, a Chartered Engineer, Fellow of the Institution of Chemical Engineers, and Senior Fellow of the Higher Education Academy, is a Professor in Process and Manufacturing Engineering and Head of Chemical Engineering at the University of Wolverhampton, UK. He holds a PhD from UMIST Manchester, a Diploma in Management Science from UMIST, and an MBA from the University of Exeter, and has worked in UK higher education for almost 37 years, during which he won research grants of more than \u00A35.5m from industry, the Engineering and Physical Sciences Research Council, the British Council, and the European Union, and published over 207 research papers in journals and conferences, 3 books and 8 book chapters.\n\nResearch funding received so far enabled him to supervise 32 PhDs and Postdocs on a variety of research topics. Prof Oduoza was former UK Chair, Society of the Chemical Industry, Electrochemical Technology Group (2006\u20132010), a member of the Engineering and Physical Sciences Research Council Peer Review College, and an Evaluator for European Union Horizon Europe.\n\nHis research interests include resource efficiency and energy engineering management, circular economy, sustainable electrochemical engineering, Net Zero carbon emissions and environmental sustainability. He sits on various subcommittees of the UK Engineering Professors Council and belongs to several international scientific and technical committees. He is guest Editor of Robotics and Integrated Manufacturing and the International Journal of Advanced Manufacturing Technology.",
+        image: oduoza
     },
 ]
 
