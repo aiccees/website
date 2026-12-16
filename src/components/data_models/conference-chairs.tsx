@@ -42,7 +42,7 @@ export const conferenceChairInfo = [
         id: 2,
         name: "Professor Abam Fidelis",
         role: "Conference Co-Chair",
-        portfolio: "Faculty of Engineering & Technology, University of Calabar",
+        portfolio: "Dean, Faculty of Engineering, University of Calabar",
         school: "University of Calabar",
         image: abam
     },
