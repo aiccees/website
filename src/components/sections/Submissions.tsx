@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { Button } from "../ui/button";
 import { Calendar, Download, Circle } from "lucide-react";
 import AOS from "../layout/AOS";
-import { conferenceVenue, conferenceYear, conferenceEdition, conferenceDateLabel, paperSubmissionOpenLabel, paperSubmissionDeadlineLabel, preConferenceDateLabel, TO_BE_ANNOUNCED, brochure2026Link, report2026Link, proceedings2026Link } from "@/lib/utils";
+import { conferenceVenue, conferenceYear, conferenceEdition, conferenceDateLabel, paperSubmissionOpenLabel, paperSubmissionDeadlineLabel, abstractAcceptanceLabel, fullPaperDeadlineLabel, preConferenceDateLabel, TO_BE_ANNOUNCED, brochure2026Link, report2026Link, proceedings2026Link } from "@/lib/utils";
 
 const info = [
   {
@@ -19,9 +19,20 @@ const info = [
   {
     id: 2,
     status: "amber",
-    text: "Abstract / Full Research Paper Submission Deadline",
+    text: "Abstract Submission Deadline",
     date: paperSubmissionDeadlineLabel ?? TO_BE_ANNOUNCED,
-    description: "Final deadline for all abstract and full research paper submissions",
+    description: "Abstracts of 300\u2013500 words, for an oral or poster presentation",
+    note: abstractAcceptanceLabel
+      ? `Acceptance (rolling): until ${abstractAcceptanceLabel}`
+      : null,
+    icon: Calendar,
+  },
+  {
+    id: 5,
+    status: "amber",
+    text: "Full Paper Deadline (Proceedings)",
+    date: fullPaperDeadlineLabel ?? TO_BE_ANNOUNCED,
+    description: "Full research papers for the peer-reviewed conference proceedings",
     icon: Calendar,
   },
   {
@@ -130,7 +141,7 @@ function Submissions() {
                 variants={itemVariants}
                 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white font-header"
               >
-                Call for Papers
+                Call for Abstracts &amp; Papers
               </motion.h2>
             </div>
 
@@ -138,11 +149,14 @@ function Submissions() {
               variants={containerVariants}
               className="grid md:grid-cols-2 lg:grid-cols-2 gap-6 mt-12"
             >
-              {info.map((item) => (
+              {info.map((item, index) => (
                 <motion.div
                   key={item.id}
                   variants={itemVariants}
-                  className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 hover:bg-white/15 transition-colors"
+                  className={`bg-white/10 backdrop-blur-lg rounded-2xl p-6 hover:bg-white/15 transition-colors ${
+                    // an odd last card (the venue) spans the full width
+                    index === info.length - 1 && info.length % 2 === 1 ? "md:col-span-2" : ""
+                  }`}
                 >
                   <div className="flex items-center gap-4 mb-4">
                     <div className="relative">
@@ -189,31 +203,31 @@ function Submissions() {
               ))}
             </motion.div>
 
-            {/* AICCEES 2027 Call for Abstract / Paper Submission flyer */}
+            {/* AICCEES 2027 Call for Abstracts & Papers flyer */}
             <motion.div
               variants={itemVariants}
               className="flex flex-col items-center gap-4 mt-10"
             >
               <a
-                href="/images/flyers/aiccees-2027-call-for-abstract-paper.jpg"
+                href="/images/flyers/aiccees-2027-call-for-abstracts-and-papers.jpg"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block w-full max-w-md rounded-xl overflow-hidden shadow-2xl ring-1 ring-white/20 hover:ring-white/50 transition"
               >
                 <img
-                  src="/images/flyers/aiccees-2027-call-for-abstract-paper.jpg"
-                  alt="AICCEES 2027 Call for Abstract / Paper Submission: thematic areas, submission dates and email"
+                  src="/images/flyers/aiccees-2027-call-for-abstracts-and-papers.jpg"
+                  alt="AICCEES 2027 Call for Abstracts & Papers: thematic areas, important dates, fees and submission email"
                   className="w-full h-auto"
                   loading="lazy"
                 />
               </a>
               <a
-                href="/images/flyers/aiccees-2027-call-for-abstract-paper.jpg"
-                download="AICCEES-2027-Call-for-Abstract-Paper.jpg"
+                href="/images/flyers/aiccees-2027-call-for-abstracts-and-papers.jpg"
+                download="AICCEES-2027-Call-for-Abstracts-and-Papers.jpg"
                 className="inline-flex items-center gap-2 rounded-md bg-white text-green-900 font-medium px-4 h-10 hover:bg-green-50 transition-colors"
               >
                 <Download className="w-4 h-4" />
-                Download the Call for Abstract / Paper flyer
+                Download the Call for Abstracts &amp; Papers flyer
               </a>
             </motion.div>
 

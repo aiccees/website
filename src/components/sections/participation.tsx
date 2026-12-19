@@ -7,7 +7,7 @@ import { Switch } from "@/components/ui/switch"
 import { Label } from "@/components/ui/label"
 import Exhibitions from './exhibitions'
 import { participationTypes } from '../data_models/about-aiccees'
-import { conferenceYear, earlyBirdDeadlineLabel } from '@/lib/utils'
+import { conferenceYear } from '@/lib/utils'
 
 
 
@@ -42,9 +42,8 @@ export default function ParticipationSection() {
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead className="w-[40%] text-black">CATEGORY</TableHead>
-                  <TableHead className="text-black">EARLY-BIRD PAYMENT (Before {earlyBirdDeadlineLabel})</TableHead>
-                  <TableHead className="text-black">LATE PAYMENT (After {earlyBirdDeadlineLabel})</TableHead>
+                  <TableHead className="w-[60%] text-black">CATEGORY</TableHead>
+                  <TableHead className="text-black">FEE</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -53,17 +52,8 @@ export default function ParticipationSection() {
                     <TableCell className="font-medium text-lg">{type.category}</TableCell>
                     <TableCell>
                       {showNGN
-                        ? `₦${type.earlyBird.ngn.toLocaleString()}`
-                        : `$${type.earlyBird.usd.toLocaleString()}`}
-                    </TableCell>
-                    <TableCell>
-                      {showNGN
-                        ? type.latePayment.ngn === 0
-                          ? "-"
-                          : `₦${type.latePayment.ngn.toLocaleString()}`
-                        : type.latePayment.usd === 0
-                          ? "-"
-                          : `$${type.latePayment.usd.toLocaleString()}`}
+                        ? `\u20A6${type.fee.ngn.toLocaleString()}`
+                        : `$${type.fee.usd.toLocaleString()}`}
                     </TableCell>
                   </TableRow>
                 ))}
