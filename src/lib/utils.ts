@@ -57,7 +57,12 @@ export const innovationChallengeBanner =
 // Keynote speakers: change to true once the AICCEES 2027 speakers have been added
 export const keynoteSpeakersAnnounced: boolean = false
 export const paperSubmissionOpenLabel: string | null = 'November 1st 2026'
+// Abstract deadline (also the deadline shown for abstract submissions)
 export const paperSubmissionDeadlineLabel: string | null = 'May 31st 2027'
+// Abstract acceptance is rolling until this date
+export const abstractAcceptanceLabel: string | null = 'June 30th 2027'
+// Full papers for the conference proceedings
+export const fullPaperDeadlineLabel: string | null = 'July 31st 2027'
 
 // Conference fees: early-bird payment deadline (shown in the fees table)
 export const earlyBirdDeadlineLabel = 'July 31st 2027'

@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { Button } from "../ui/button";
 import { Calendar, Download, Circle } from "lucide-react";
 import AOS from "../layout/AOS";
-import { conferenceVenue, conferenceYear, conferenceEdition, conferenceDateLabel, paperSubmissionOpenLabel, paperSubmissionDeadlineLabel, preConferenceDateLabel, TO_BE_ANNOUNCED, brochure2026Link, report2026Link, proceedings2026Link } from "@/lib/utils";
+import { conferenceVenue, conferenceYear, conferenceEdition, conferenceDateLabel, paperSubmissionOpenLabel, paperSubmissionDeadlineLabel, abstractAcceptanceLabel, fullPaperDeadlineLabel, preConferenceDateLabel, TO_BE_ANNOUNCED, brochure2026Link, report2026Link, proceedings2026Link } from "@/lib/utils";
 
 const info = [
   {
@@ -19,9 +19,20 @@ const info = [
   {
     id: 2,
     status: "amber",
-    text: "Abstract / Full Research Paper Submission Deadline",
+    text: "Abstract Submission Deadline",
     date: paperSubmissionDeadlineLabel ?? TO_BE_ANNOUNCED,
-    description: "Final deadline for all abstract and full research paper submissions",
+    description: "Abstracts of 300\u2013500 words, for an oral or poster presentation",
+    note: abstractAcceptanceLabel
+      ? `Acceptance (rolling): until ${abstractAcceptanceLabel}`
+      : null,
+    icon: Calendar,
+  },
+  {
+    id: 5,
+    status: "amber",
+    text: "Full Paper Deadline (Proceedings)",
+    date: fullPaperDeadlineLabel ?? TO_BE_ANNOUNCED,
+    description: "Full research papers for the peer-reviewed conference proceedings",
     icon: Calendar,
   },
   {
@@ -130,7 +141,7 @@ function Submissions() {
                 variants={itemVariants}
                 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white font-header"
               >
-                Call for Papers
+                Call for Abstracts &amp; Papers
               </motion.h2>
             </div>
 
@@ -138,11 +149,14 @@ function Submissions() {
               variants={containerVariants}
               className="grid md:grid-cols-2 lg:grid-cols-2 gap-6 mt-12"
             >
-              {info.map((item) => (
+              {info.map((item, index) => (
                 <motion.div
                   key={item.id}
                   variants={itemVariants}
-                  className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 hover:bg-white/15 transition-colors"
+                  className={`bg-white/10 backdrop-blur-lg rounded-2xl p-6 hover:bg-white/15 transition-colors ${
+                    // an odd last card (the venue) spans the full width
+                    index === info.length - 1 && info.length % 2 === 1 ? "md:col-span-2" : ""
+                  }`}
                 >
                   <div className="flex items-center gap-4 mb-4">
                     <div className="relative">
