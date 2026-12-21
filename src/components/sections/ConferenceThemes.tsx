@@ -109,13 +109,15 @@ const themes: { title: string; icon: LucideIcon; points: string[] }[] = [
     ],
   },
   {
-    title: 'Climate Resilience, Energy Security and Resilient Infrastructure',
+    title: 'Climate Resilience, Energy Security, Materials Protection and Sustainable Infrastructure',
     icon: ShieldCheck,
     points: [
       'Climate-proof energy systems',
       'Extreme weather resilience and disaster preparedness',
       'The water-energy-food nexus',
       'Resilient cities and energy security',
+      'Corrosion science and materials protection',
+      'Asset integrity and infrastructure durability',
     ],
   },
   {

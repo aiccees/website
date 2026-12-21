@@ -3,47 +3,39 @@ export const aboutAiccees = [
     " In order to achieve the Sustainable Development Goals in Africa, effective collaboration between academia and industry is necessary to create a sustainable and transformative win-win situation for all stakeholders. However, research conducted by African institutions addressing the unique challenges faced by the continent often ends up in academic libraries with little or no impact on society. To address this issue, the Africa International Conference on Clean Energy and Energy Storage (AICCEES) aims to bring together researchers and industry experts to share knowledge and discuss innovative solutions for the clean energy transition in Africa. The conference will feature industry leaders, experts, researchers, government agencies, regulators, multilateral organizations, industry bodies, and more in the field of clean energy and energy storage."
 ]
 
+// Conference fees: one price per category (no early-bird / late split since December 2026)
 export const participationTypes = [
     {
       category: "Delegate Package",
-      earlyBird: {
+      fee: {
         ngn: 70000,
         usd: 70
-      },
-      latePayment: {
-        ngn: 170000,
-        usd: 170
       }
     },
     {
-      category: "Delegate + Only Paper Presentation",
-      earlyBird: {
-        ngn: 150000,
-        usd: 150
-      },
-      latePayment: {
+      category: "Delegate + Abstract or Poster",
+      fee: {
         ngn: 250000,
         usd: 250
       }
     },
     {
-      category: "Delegate + Paper Presentation + Publication",
-      earlyBird: {
+      category: "Delegate + Paper Presentation",
+      fee: {
         ngn: 250000,
         usd: 250
-      },
-      latePayment: {
+      }
+    },
+    {
+      category: "Delegate + Presentation + Publication",
+      fee: {
         ngn: 350000,
         usd: 350
       }
     },
     {
       category: "Open Access Publication",
-      earlyBird: {
-        ngn: 550000,
-        usd: 550
-      },
-      latePayment: {
+      fee: {
         ngn: 550000,
         usd: 550
       }
